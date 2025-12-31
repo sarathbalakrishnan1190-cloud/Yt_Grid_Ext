@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Grid Customizer",
+  "version": "1.0",
+  "description": "Change YouTube video grid layout",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["*://www.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
